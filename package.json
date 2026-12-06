@@ -1,6 +1,6 @@
 {
   "name": "dsh-mimo-studio-link",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "在左侧栏增加入口，点击后通过 DSH 内置浏览器面板打开原生 Xiaomi MiMo Studio 网页版。",
   "license": "MIT",
   "type": "module",
@@ -8,7 +8,14 @@
     "type": "git",
     "url": "git+https://github.com/jyz48prsbr-netizen/dsh-mimo-studio-link.git"
   },
-  "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "web-link", "sidebar", "mimo"],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "web-link",
+    "sidebar",
+    "mimo"
+  ],
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -23,10 +30,13 @@
     "cordis.patch.yml",
     "locale/*.json",
     "docs",
-    "icon.svg"
+    "icon.svg",
+    "CHANGELOG.md"
   ],
   "dsh": {
-    "bundle": { "patch": "./cordis.patch.yml" },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
     "client": {
       "platform": "web",
       "immediately": true,
@@ -36,5 +46,13 @@
         "@deepseek-ai/dsh-client-ui-sidebar-browser"
       ]
     }
+  },
+  "author": "口口口口亦大",
+  "homepage": "https://github.com/jyz48prsbr-netizen/dsh-mimo-studio-link#readme",
+  "bugs": {
+    "url": "https://github.com/jyz48prsbr-netizen/dsh-mimo-studio-link/issues"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
   }
 }
