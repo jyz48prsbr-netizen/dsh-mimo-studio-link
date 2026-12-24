@@ -1,6 +1,6 @@
 {
   "name": "dsh-mimo-studio-link",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "在左侧栏增加入口，点击后通过 DSH 内置浏览器面板打开原生 Xiaomi MiMo Studio 网页版。",
   "license": "MIT",
   "type": "module",
@@ -47,7 +47,7 @@
       ]
     },
     "compatibility": {
-      "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+      "dsh": ">=0.2.0-rc.1 <0.5.0-0"
     }
   },
   "author": "口口口口亦大",
@@ -59,6 +59,6 @@
     "registry": "https://registry.npmjs.org/"
   },
   "engines": {
-    "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+    "dsh": ">=0.2.0-rc.1 <0.5.0-0"
   }
 }
